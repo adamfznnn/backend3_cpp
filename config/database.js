@@ -8,11 +8,7 @@ const sequelize = new Sequelize(
   {
     host: process.env.DB_HOST,
     dialect: 'mysql',
-    port: 3306, // Paksa ke port 3306
-    logging: console.log, // Aktifkan log sementara untuk lihat error detail
-    dialectOptions: {
-      connectTimeout: 60000 // Beri waktu tunggu lebih lama (60 detik)
-    }
+    logging: false,
   }
 );
 
