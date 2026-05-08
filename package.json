@@ -20,12 +20,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/adamfznnn/tugas2_cpp.git"
+    "url": "git+https://github.com/adamfznnn/backend3_cpp.git"
   },
   "bugs": {
-    "url": "https://github.com/adamfznnn/tugas2_cpp/issues"
+    "url": "https://github.com/adamfznnn/backend3_cpp/issues"
   },
-  "homepage": "https://github.com/adamfznnn/tugas2_cpp#readme",
+  "homepage": "https://github.com/adamfznnn/backend3_cpp#readme",
   "devDependencies": {
     "nodemon": "^3.1.14"
   }
